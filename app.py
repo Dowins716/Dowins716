@@ -8,6 +8,8 @@ if "balance_naira" not in st.session_state:
     st.session_state.balance_naira = 0
 if "transactions" not in st.session_state:
     st.session_state.transactions = []
+if "balance_btc" not in st.session_state:
+        st.session_state.balance_btc = 0.0
 if "user" not in st.session_state:
     st.session_state.user = ""
 if "phone" not in st.session_state:
