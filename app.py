@@ -1,16 +1,20 @@
 import streamlit as st
 import requests
 
-if "balance" not in st.session_state:
-    st.session_state.balance = 0
+
 if "balance_dollar" not in st.session_state:
     st.session_state.balance_dollar = 0
-if "bitcoin" not in st.session_state:
-    st.session_state.bitcoin = 0
-if "user_name" not in st.session_state:
-    st.session_state.user_name = ""
-st.set_page_config(page_title="DOMINS - Bitcoin Trading", page_icon="₿")
-st.title("₿ DOMINS BITCOIN TRADING")
+if "balance_btc" not in st.session_state:
+    st.session_state.balance_btc = 0.0
+if "transactions" not in st.session_state:
+    st.session_state.transactions = []
+if "user" not in st.session_state:
+    st.session_state.user = ""
+if "phone" not in st.session_state:
+    st.session_state.phone = ""
+    
+    
+
 st.write("**real &  Trading - Real  Version**")
 st.warning("⚠️ This is a Real for trading. real money is used here. Real  trading will use live prices and real payments.")
 
