@@ -4,8 +4,8 @@ import requests
 
 if "balance_dollar" not in st.session_state:
     st.session_state.balance_dollar = 0
-if "balance_btc" not in st.session_state:
-    st.session_state.balance_btc = 0.0
+if "balance_naira" not in st.session_state:
+    st.session_state.balance_naira = 0
 if "transactions" not in st.session_state:
     st.session_state.transactions = []
 if "user" not in st.session_state:
