@@ -52,7 +52,7 @@ if st.button("Create My Account"):
 if st.session_state.user:
     st.header(f"3. Your Real Wallet - {st.session_state.user}")
     st.write(f"**Dollar Balance (REAL):** ₦{st.session_state.balance_naira:,}")
-    st.write(f"**Bitcoin Balance (REAL):** {st.session_state.balance_btc:.8f} BTC")
+    st.write(f"**Bitcoin Balance (REAL):** {st.session_state.balance_btc} BTC")
 
     st.subheader("Add real Money (For Real Trading Only)")
     real_amount = st.number_input("Amount to add for testing", min_value=0, value=10000)
