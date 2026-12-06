@@ -1,6 +1,14 @@
 import streamlit as st
 import requests
 
+if "balance" not in st.session_state:
+    st.session_state.balance = 0
+if "balance_dollar" not in st.session_state:
+    st.session_state.balance_dollar = 0
+if "bitcoin" not in st.session_state:
+    st.session_state.bitcoin = 0
+if "user_name" not in st.session_state:
+    st.session_state.user_name = ""
 st.set_page_config(page_title="DOMINS - Bitcoin Trading", page_icon="₿")
 st.title("₿ DOMINS BITCOIN TRADING")
 st.write("**real &  Trading - Real  Version**")
@@ -60,7 +68,8 @@ if st.session_state.user:
             st.rerun()
         else:
             st.error("You no get enough real balance.")
-deposit_amount = st.number_input("How much you want deposit? ($)", min_value=1000)
+
+    deposit_amount = st.number_input("How much you want deposit? ($)", min_value=1000)
 
 if st.button("Deposit"):
     st.session_state.balance_dollar += deposit_amount
